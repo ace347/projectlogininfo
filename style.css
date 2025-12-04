@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Poppins, sans-serif;
+  background: linear-gradient(180deg, #7bbcff, #0056b3);
+  overflow: hidden;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50px;
+  filter: blur(10px);
+  opacity: 0.4;
+  background: rgba(255, 255, 255, 0.3);
+}
+.shape.one {
+  width: 300px;
+  height: 80px;
+  top: 10%;
+  left: 10%;
+}
+.shape.two {
+  width: 200px;
+  height: 200px;
+  top: 60%;
+  left: 70%;
+  border-radius: 50%;
+}
+.shape.three {
+  width: 150px;
+  height: 50px;
+  top: 70%;
+  left: 20%;
+}
+
+.login-box {
+  width: 350px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: white;
+  position: relative;
+  z-index: 10;
+}
+
+.login-box h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.input-box {
+  text-align: left;
+  margin: 15px 0;
+}
+.input-box label {
+  font-size: 14px;
+}
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #004a99;
+  color: white;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.social {
+  margin-top: 20px;
+}
+.social button {
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: white;
+}
+
+.register-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+.register-text a {
+  color: #d6ecff;
+  text-decoration: none;
+}
